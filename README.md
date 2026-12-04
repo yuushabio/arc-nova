@@ -4,6 +4,22 @@ A Windows-style start menu and taskbar for GNOME Shell 50 and 51 (Ubuntu 26.04),
 
 Arc Nova is a separate extension based on [Arc Menu](https://gitlab.com/LinxGem33/Arc-Menu) by LinxGem33. It uses the classic two-column layout and the original Arc icons, but the code is new and it has its own name, ID (`arc-nova@yuushabio`) and settings, so it can't clash with Arc Menu or ArcMenu.
 
+![The Arc Nova start menu open on the Arc Dark theme, with the bottom taskbar and the desktop clock](docs/screenshots/desktop.jpg)
+
+## Screenshots
+
+| Search as you type | Window previews |
+|---|---|
+| ![Start menu search for "text", with Text Editor selected](docs/screenshots/search.png) | ![Two Text Editor windows shown as live previews above the taskbar](docs/screenshots/window-picker.jpg) |
+
+**Themes:** Arc Light, Midnight, Ocean, Forest, Rose and High Contrast (Arc Dark is at the top).
+
+![Six desktops, one per theme, each with its own wallpaper, taskbar colour and desktop clock](docs/screenshots/themes.jpg)
+
+**Settings:** the theme gallery.
+
+<img src="docs/screenshots/settings.jpg" alt="The Arc Nova settings window showing the theme gallery" width="560">
+
 ## Features
 
 - **Start menu.** Pinned apps, All Programs by category, and search. Search covers app names and keywords, plus built-in actions like *Take a Screenshot* or *Lock Screen*. The right column has your folders, system shortcuts, and Log Out / Lock / Power Off.
