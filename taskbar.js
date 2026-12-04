@@ -118,10 +118,15 @@ class WindowPicker extends PopupMenu.PopupMenu {
         this._scrollView = new St.ScrollView({
             hscrollbar_policy: St.PolicyType.NEVER,
             vscrollbar_policy: St.PolicyType.NEVER,
-            overlay_scrollbars: true,
+            // Below the previews, not on top of them: an overlay scrollbar
+            // sits under the previews' buttons, which take its clicks
+            overlay_scrollbars: false,
             child: this._row,
         });
         this.box.add_child(this._scrollView);
+        // The scroll view would take the wheel itself (and, scrolling only
+        // sideways, ignore it), so handle it there before St does
+        this._scrollView.connect('scroll-event', (_actor, event) => this._onScroll(event));
         this.actor.connect('scroll-event', (_actor, event) => this._onScroll(event));
 
         Main.uiGroup.add_child(this.actor);

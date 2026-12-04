@@ -123,6 +123,8 @@ BASE = '''/* Layout, shared by every theme */
   padding: 8px; }
 .arcnova-window-picker-row {
   spacing: 6px; }
+.arcnova-window-picker StScrollBar {
+  margin-top: 6px; }
 .arcnova-window-preview {
   padding: 8px;
   border-radius: 10px; }
