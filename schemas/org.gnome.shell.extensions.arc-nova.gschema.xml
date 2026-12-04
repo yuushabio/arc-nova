@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="arc-nova">
+  <schema id="org.gnome.shell.extensions.arc-nova" path="/org/gnome/shell/extensions/arc-nova/">
+    <key name="menu-button-label" type="s">
+      <default>"Arc Nova"</default>
+      <summary>Panel button label</summary>
+      <description>Text shown on the Arc Nova panel button.</description>
+    </key>
+    <key name="menu-button-icon" type="s">
+      <default>"arc-menu-symbolic"</default>
+      <summary>Panel button icon</summary>
+      <description>Icon name for the Arc Nova panel button.</description>
+    </key>
+    <key name="show-button-label" type="b">
+      <default>false</default>
+      <summary>Show panel label</summary>
+      <description>Whether to show the Arc Nova text label in panel.</description>
+    </key>
+    <key name="max-results" type="i">
+      <default>20</default>
+      <summary>Max listed apps</summary>
+      <description>Maximum number of applications shown in the menu list.</description>
+    </key>
+    <key name="pinned-apps" type="as">
+      <default>[]</default>
+      <summary>Pinned application desktop IDs</summary>
+      <description>Desktop-file IDs of applications shown at the top of Arc Nova.</description>
+    </key>
+    <key name="show-favorites" type="b">
+      <default>false</default>
+      <summary>Show taskbar pins in Start</summary>
+      <description>Also list the apps pinned to the taskbar (GNOME favorites) in the menu's pinned section.</description>
+    </key>
+    <key name="show-system-actions" type="b">
+      <default>true</default>
+      <summary>Show system shortcuts</summary>
+      <description>Show Software, Settings, Tweaks, Terminal and Overview shortcuts in the right column.</description>
+    </key>
+    <key name="menu-theme" type="s">
+      <default>"default"</default>
+      <summary>Menu theme</summary>
+      <description>Color theme of the Arc Nova popup. "default" follows the shell theme.</description>
+    </key>
+    <key name="toggle-menu-shortcut" type="as">
+      <default><![CDATA[['<Super>z']]]></default>
+      <summary>Open menu shortcut</summary>
+      <description>Keyboard shortcut that opens Arc Nova on the monitor under the pointer.</description>
+    </key>
+    <key name="taskbar-mode" type="b">
+      <default>true</default>
+      <summary>Bottom taskbar</summary>
+      <description>Move the top bar to the bottom as a taskbar with pinned and running apps, replacing the dock layout.</description>
+    </key>
+    <key name="multi-monitor" type="b">
+      <default>true</default>
+      <summary>Show on all monitors</summary>
+      <description>Add a bar with its own menu button and taskbar on every monitor. Each menu opens on the monitor its button is on.</description>
+    </key>
+    <key name="override-super-key" type="b">
+      <default>true</default>
+      <summary>Super key opens the menu</summary>
+      <description>Open Arc Nova with the Super key instead of the Activities overview.</description>
+    </key>
+    <key name="apply-desktop-look" type="b">
+      <default>true</default>
+      <summary>Change desktop with theme</summary>
+      <description>When picking a theme, also set its wallpaper, icon theme, accent colour and light or dark style.</description>
+    </key>
+    <key name="saved-desktop-look" type="s">
+      <default>""</default>
+      <summary>Saved desktop look</summary>
+      <description>JSON backup of the desktop settings from before the first theme was applied. Empty when nothing is saved.</description>
+    </key>
+    <key name="start-pins-seeded" type="b">
+      <default>false</default>
+      <summary>Start pins seeded</summary>
+      <description>Whether the taskbar pins were copied into the Start pins once, when the two lists were separated.</description>
+    </key>
+    <key name="pins-on-all-monitors" type="b">
+      <default>true</default>
+      <summary>Pinned apps on all monitors</summary>
+      <description>Show the taskbar pins on every monitor's taskbar, not only the main one.</description>
+    </key>
+    <key name="clock-all-monitors" type="b">
+      <default>true</default>
+      <summary>Taskbar clock on all monitors</summary>
+      <description>Show the taskbar's date and time on every monitor's taskbar, not only the main one. Clicking it opens the calendar on that monitor.</description>
+    </key>
+    <key name="show-desktop-button" type="b">
+      <default>true</default>
+      <summary>Show desktop button</summary>
+      <description>A thin button at the right end of the taskbar that minimizes all windows, and restores them on the next click.</description>
+    </key>
+    <key name="taskbar-color" type="s">
+      <default>""</default>
+      <summary>Taskbar colour</summary>
+      <description>CSS colour for the taskbar, such as "rgba(30, 30, 46, 0.9)". Empty uses the theme's colour.</description>
+    </key>
+    <key name="desktop-clock" type="b">
+      <default>true</default>
+      <summary>Desktop clock</summary>
+      <description>Show the time and date on the desktop.</description>
+    </key>
+    <key name="desktop-clock-position" type="s">
+      <choices>
+        <choice value="top-right"/>
+        <choice value="top-left"/>
+        <choice value="bottom-right"/>
+        <choice value="bottom-left"/>
+        <choice value="center"/>
+      </choices>
+      <default>"top-right"</default>
+      <summary>Desktop clock position</summary>
+      <description>Corner (or the centre) of each monitor's work area where the clock sits.</description>
+    </key>
+    <key name="desktop-clock-all-monitors" type="b">
+      <default>true</default>
+      <summary>Desktop clock on all monitors</summary>
+      <description>Show the clock on every monitor, not only the main one.</description>
+    </key>
+    <key name="desktop-clock-text" type="s">
+      <choices>
+        <choice value="auto"/>
+        <choice value="light"/>
+        <choice value="dark"/>
+      </choices>
+      <default>"auto"</default>
+      <summary>Desktop clock text colour</summary>
+      <description>"auto" picks light or dark text to suit the current theme's wallpaper.</description>
+    </key>
+    <key name="desktop-clock-size" type="i">
+      <range min="50" max="200"/>
+      <default>100</default>
+      <summary>Desktop clock size</summary>
+      <description>Size of the desktop clock in percent.</description>
+    </key>
+  </schema>
+</schemalist>

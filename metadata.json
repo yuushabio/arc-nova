@@ -1,0 +1,9 @@
+{
+  "uuid": "arc-nova@yuushabio",
+  "name": "Arc Nova",
+  "description": "A Windows-style start menu, taskbar and themes for GNOME Shell 50+. Based on Arc Menu by LinxGem33.",
+  "shell-version": ["50", "51"],
+  "settings-schema": "org.gnome.shell.extensions.arc-nova",
+  "gettext-domain": "arc-nova",
+  "version": 1
+}
